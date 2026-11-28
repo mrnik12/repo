@@ -102,7 +102,6 @@ Maintainer: reMTA
 Author: reMTA
 Section: Applications
 Depends: firmware (>= 6.0)
-Icon: file:///Applications/reMTA.app/Icon.png
 Architecture: iphoneos-arm
 Version: 0.7.6~beta2
 Installed-Size: 18224
@@ -111,4 +110,6 @@ Size: 4003646
 MD5sum: 3a71fdd07fb92d66b9d82b1b88bd8648
 SHA1: 0fea087291da68d3ddc0877760377139f6407e5d
 SHA256: 0ea8b39146c841e5be26f92a8f3527476bd65c44334edd34b8a602ef77399823
+Icon: file:///Applications/reMTA.app/Icon.png
+Depiction: https://mrnik12.github.io/repo/remta.html
 

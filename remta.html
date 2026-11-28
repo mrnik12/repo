@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Unofficial NYC subway and bus app for legacy iPhones.">
+<title>reMTA</title>
+<style>
+  body {
+    margin: 0;
+    background: #edf1f5;
+    color: #172537;
+    font: 15px/1.45 "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  main { display: block; max-width: 560px; margin: 0 auto; padding: 14px 12px 24px; }
+  h1, h2, h3, p { margin: 0; }
+  .summary {
+    background: #132940;
+    color: #fff;
+    border-radius: 10px;
+    padding: 16px;
+  }
+  .package { display: table; width: 100%; }
+  .package-icon { display: table-cell; width: 60px; padding-right: 12px; vertical-align: middle; }
+  .package-icon img { display: block; }
+  .package-title { display: table-cell; vertical-align: middle; }
+  h1 { font-size: 27px; line-height: 1.15; }
+  .version { font-size: 13px; color: #b6d2e4; margin-top: 4px; }
+  .summary p { margin-top: 12px; color: #e3eef6; }
+  h2 { margin: 20px 0 7px; color: #475a70; font-size: 14px; line-height: 1.3; }
+  .group {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    background: #fff;
+    border: 1px solid #cdd7e0;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .group > li { padding: 10px 12px; }
+  .group > li + li { border-top: 1px solid #dce3eb; }
+  .compatibility { border-collapse: separate; border-spacing: 0; width: 100%; }
+  .compatibility th, .compatibility td { padding: 9px 11px; text-align: left; }
+  .compatibility thead th { background: #f7f9fc; color: #52647a; font-size: 12px; }
+  .compatibility tbody th { font-weight: bold; white-space: nowrap; }
+  .compatibility tbody th, .compatibility tbody td { border-top: 1px solid #dce3eb; }
+  .compatibility td { color: #1e634a; }
+  .compatibility .untested { color: #80521b; }
+  .note { margin: 8px 1px 0; color: #475a70; font-size: 13px; }
+  h3 { font-size: 15px; }
+  h3 + p { margin-top: 3px; color: #475a70; }
+  .release {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 4px;
+    background: #e2eff9;
+    color: #174b73;
+    font-size: 13px;
+    font-weight: bold;
+  }
+  .release + p { margin-top: 6px; }
+</style>
+<style>.beta {margin-top:12px;padding:10px 12px;background:#fff4d9;color:#654410;border:1px solid #ddc48c;border-radius:8px}</style>
+</head>
+<body><main>
+  <div class="summary">
+    <div class="package">
+      <div class="package-icon"><img src="remta-icon.png" width="60" height="60" alt=""></div>
+      <div class="package-title"><h1>reMTA</h1><div class="version">0.7.6 Beta 2 &middot; mrnik</div></div>
+    </div>
+    <p>Unofficial NYC subway and bus app for legacy iPhones.</p>
+  </div>
+  <p class="beta"><strong>Public beta.</strong> Bugs are possible. Plan Trip and More are still in development.</p>
+  <h2>Compatibility</h2>
+  <ul class="group">
+    <li><h3>iOS 6.0&ndash;6.1.6</h3><p>Target range. Earlier builds ran on iPhone 4S. iOS 6.0&ndash;6.1.2 and iPhone 3GS still need testing.</p></li>
+    <li><h3>Other versions</h3><p>iOS 7&ndash;10 are untested. iOS 11 and later cannot run this 32-bit build.</p></li>
+  </ul>
+  <p class="note">Requires a jailbroken device. Open reMTA from the Home Screen after installing.</p>
+  <h2>Features</h2>
+  <ul class="group">
+    <li><h3>Subway and bus maps</h3><p>Browse routes and nearby stops, or tap a stop to see arrivals.</p></li>
+    <li><h3>Live arrivals</h3><p>See upcoming trains and buses. Bus arrivals require no personal API key.</p></li>
+    <li><h3>Service alerts and favorites</h3><p>Check alerts and reroutes, and save the routes you use most.</p></li>
+  </ul>
+  <p class="note">When reporting a bug, include your device model, iOS version, and steps to reproduce it.</p>
+</main></body></html>
