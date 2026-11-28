@@ -94,3 +94,20 @@ MD5sum: 2e1d52e3452f30cc72db8d11e619a830
 SHA1: db2887a6873cc6a389a9e004871c1aad425e0bc1
 SHA256: 377519f58bb571f728e3b0648a50aa410c308aebabe86fdd15488eadc47f9af7
 
+Package: org.remta.app
+Name: reMTA
+Description: Unofficial public beta for NYC subway and bus information on iOS 6.
+ Subway and bus maps, live arrivals, and service alerts. Some features are still in development.
+Maintainer: reMTA
+Author: reMTA
+Section: Applications
+Depends: firmware (>= 6.0)
+Architecture: iphoneos-arm
+Version: 0.7.6~beta2
+Installed-Size: 18224
+Filename: ./debs/reMTA-0.7.6-beta2.deb
+Size: 4003646
+MD5sum: 3a71fdd07fb92d66b9d82b1b88bd8648
+SHA1: 0fea087291da68d3ddc0877760377139f6407e5d
+SHA256: 0ea8b39146c841e5be26f92a8f3527476bd65c44334edd34b8a602ef77399823
+
