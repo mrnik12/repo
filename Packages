@@ -103,13 +103,12 @@ Author: reMTA
 Section: Applications
 Depends: firmware (>= 6.0)
 Architecture: iphoneos-arm
-Version: 0.7.6~beta2
+Version: 0.7.6~beta2-1
 Installed-Size: 18224
-Filename: ./debs/reMTA-0.7.6-beta2.deb
-Size: 4003646
-MD5sum: 3a71fdd07fb92d66b9d82b1b88bd8648
-SHA1: 0fea087291da68d3ddc0877760377139f6407e5d
-SHA256: 0ea8b39146c841e5be26f92a8f3527476bd65c44334edd34b8a602ef77399823
+Filename: ./debs/org.remta.app_0.7.6~beta2-1_iphoneos-arm.deb
+Size: 4002360
+MD5sum: 055dadddfecf4ad22519a250645883c2
+SHA1: d4eabfa3d39d82cdff6b278dbf160cf68ed9c26d
+SHA256: 80677b1e9d4a075bd35c75c29c3a5fc9e8e7218f3f19a7018af868b77713dd5d
 Icon: file:///Applications/reMTA.app/Icon.png
 Depiction: https://mrnik12.github.io/repo/remta.html
-
