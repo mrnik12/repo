@@ -6,16 +6,16 @@ Codename: stable
 Architectures: iphoneos-arm
 Components: main
 Description: Cydia packages by mrnik
-Date: Wed, 02 Dec 2026 00:54:30 GMT
+Date: Fri, 04 Dec 2026 02:29:47 GMT
 MD5Sum:
- 2e910bec9c867eeacfb1786874620a11     4916 Packages
- bf7bb44ae6ff9767e1e81c02c534fc82     1610 Packages.gz
- fb38775ad2f71e52fcc1fe98bea66664     1846 Packages.bz2
+ a0c48c696f4367df98a71664c5de5556     5794 Packages
+ 29e2842820466b6f790f3904580d982e     1780 Packages.gz
+ 10d6abcc8e65f3d8d562124265f4e0c7     2010 Packages.bz2
 SHA1:
- a217e77a66f06dd2805c3f7ae058b7fe3f938eb8     4916 Packages
- 7a9a508edebe5b27f6d5381e6ce023833b3d0ea3     1610 Packages.gz
- 4a137c851680f6700a98e9bde8293c8f71313c85     1846 Packages.bz2
+ 1a9973df1382757947b632870a9b4f1650c06682     5794 Packages
+ f4886d5ccc8f7c9541f89ca63fe3b50c66b34d14     1780 Packages.gz
+ f514cd81fab4bbcb5e1f0ea2191ecd18dcc35006     2010 Packages.bz2
 SHA256:
- ed6727fee76779e4da92aed5f238125d6fcf1825c3b0d7415fa061917bf41bc3     4916 Packages
- b0e5c10a7e3ff1b2f7e06f05dbe25bcea694fcab24a4342f0e8335ca0807275f     1610 Packages.gz
- 049fdb4cec367242d45acc71e6fa9aeec4a99bea8412e621f00b294ed5ad7f52     1846 Packages.bz2
+ c988f54d9f8f1073e2e8def5089aaf31b12b194e24caf2f1484cb7e6f913fab6     5794 Packages
+ b4565429a579397131340f2a8a7a204961a063e547c7fddd55d4f4c875fb2830     1780 Packages.gz
+ de9f912b8c2c652379e97fdb1044f05839864cd9745eb0bedaebb83d6346430f     2010 Packages.bz2
