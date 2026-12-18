@@ -176,3 +176,28 @@ MD5sum: b2f8887927dfeadd3d1e945b207e2dd5
 SHA1: f2ea9afe78f321f4add07c279f64f4fbed3cdf34
 SHA256: 0a07007ebd79776ba8b77dba1747e61161c73866e1b72a95c2286f01eaf53a34
 
+Package: org.legacyshazam.smoke
+Name: ShazamX
+Version: 0.6.0
+Architecture: iphoneos-arm
+Description: Music recognition and playback improvements for Shazam 5.1.1, 5.5.1 and 7.2.0.
+ .
+ Record tags offline and retry them automatically when Shazam is open and back online.
+ .
+ Render is the recognition server.
+ .
+ Play song previews and share tracks from new matches and saved tags.
+ .
+ Enable or disable ShazamX in Settings > ShazamX.
+Maintainer: mrnik12
+Author: mrnik12
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: file:///Library/Application%20Support/LegacyShazam/Icon.png
+Depiction: https://mrnik12.github.io/repo/shazamx.html
+Filename: ./debs/org.legacyshazam.smoke_0.6.0_iphoneos-arm.deb
+Size: 90118
+MD5sum: fa3fd85cf6ba4aeb6827a627cdff7b96
+SHA1: 7f25d2da386b9d414fe4b95573796ae711ba171b
+SHA256: c359ad9491a497d2a9740d3276a6d0525f8ab085bdc3926f12425574a1d323ac
+
